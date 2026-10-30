@@ -1,7 +1,7 @@
 {
   "App": {
     "name": "soyjoshua",
-    "version": "1.0.142"
+    "version": "1.0.144"
   },
   "documents": {
     "Builder:Page Builder": {
@@ -14,15 +14,14 @@
       "__app__": "loopar"
     },
     "App:soyjoshua": {
-      "type": "Web App",
+      "has_website": 1,
       "name": "soyjoshua",
       "description": "Soy Joshua — Creador de contenido hondureño",
-      "version": "1.0.142",
+      "version": "1.0.144",
       "autor": "alfredrz2012@gmail.com",
       "icon": "Clapperboard",
-      "footer_height": "",
+      "gap": "",
       "col_padding": "",
-      "col_margin": "",
       "logo": "[{\"name\":\"soyjoshua-logo-navy.svg\",\"size\":10045,\"type\":\"image\",\"src\":\"/assets/public/soyjoshua-logo-navy.svg\"}]",
       "logo_dark": "[{\"name\":\"soyjoshua-logo-blanco.svg\",\"size\":10045,\"type\":\"image\",\"src\":\"/assets/public/soyjoshua-logo-blanco.svg\"}]",
       "logo_mini": "[{\"name\":\"soyjoshua-monograma-navy.svg\",\"size\":2882,\"type\":\"image\",\"src\":\"/assets/public/soyjoshua-monograma-navy.svg\"}]",
@@ -43,88 +42,79 @@
       "menu_items": [
         {
           "parent_document": "App",
-          "name": "IcUCl2MuA74Bp3J",
+          "name": "GUBnpf7Iy2YJhQ7",
           "page": "Soyjoshua Home",
           "link": "Inicio",
           "parent_menu": null,
-          "router_only": 0,
-          "document_parent_name": null
+          "document_parent_name": null,
+          "router_only": 0
         },
         {
           "parent_document": "App",
-          "name": "Q127p82P18Xjh0y",
+          "name": "f70H4lCPf28XB15",
           "page": "Soyjoshua Quien Soy",
           "link": "Quien Soy",
           "parent_menu": null,
-          "router_only": 0,
-          "document_parent_name": null
+          "document_parent_name": null,
+          "router_only": 0
         },
         {
           "parent_document": "App",
-          "name": "Q9twX4f7sSOgBpd",
+          "name": "OAU0jVt7nv9Zpe7",
           "page": "Soyjoshua Videos",
           "link": "Videos",
           "parent_menu": null,
-          "router_only": 0,
-          "document_parent_name": null
+          "document_parent_name": null,
+          "router_only": 0
         },
         {
           "parent_document": "App",
-          "name": "L5Ac7vt1hZ98YkO",
+          "name": "d9XehqWK2ClAQmg",
           "page": "Soyjoshua Galeria",
           "link": "Galeria",
           "parent_menu": null,
-          "router_only": 0,
-          "document_parent_name": null
+          "document_parent_name": null,
+          "router_only": 0
         },
         {
           "parent_document": "App",
-          "name": "E641sd7ML8lCWtm",
+          "name": "atwiW20IP9Ak7QL",
           "page": "Soyjoshua Colabora",
           "link": "Colabora",
           "parent_menu": null,
-          "router_only": 0,
-          "document_parent_name": null
+          "document_parent_name": null,
+          "router_only": 0
         },
         {
           "parent_document": "App",
-          "name": "fCXRVFBIHOJ9WNA",
+          "name": "Otl7Gpu3xrI0L71",
           "page": "Soyjoshua Contacto",
           "link": "Contacto",
           "parent_menu": null,
-          "router_only": 0,
-          "document_parent_name": null
+          "document_parent_name": null,
+          "router_only": 0
         }
       ],
       "menu_actions": [
         {
           "parent_document": "App",
-          "name": "RSeLi47dPCuEJ1B",
+          "name": "E8h72KskCQw9tg0",
           "icon": "SiFacebook",
           "action": "https://www.facebook.com/people/Soy-Joshua/61557748516011/"
         },
         {
           "parent_document": "App",
-          "name": "Js10CrXa7YpZL9n",
+          "name": "IlUWwJYNKOVtj4g",
           "icon": "SiYoutube",
           "action": "https://www.youtube.com/@soyjoshuahn"
         }
       ],
       "info": ""
     },
-    "Entity:Module Group": {
-      "__app__": "loopar"
-    },
-    "Module Group:modules": {
-      "name": "modules",
-      "description": "Modules",
-      "in_sidebar": 1
-    },
     "Module:soyjoshua": {
       "name": "soyjoshua",
       "description": "soyjoshua",
       "app_name": "soyjoshua",
-      "module_group": "modules",
       "icon": "Clapperboard",
       "in_sidebar": 1
     },
